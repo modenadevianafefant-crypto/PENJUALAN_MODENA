@@ -7,6 +7,7 @@ include '../koneksi.php';
     <div class="panel">
         <div class="panel-heading">
             <h3 class="panel-title">Data Kendaraan</h3>
+            <h3 class="panel-title">Data Barang Penjualan</h3>
         </div>
         <div class="panel-body">
 
